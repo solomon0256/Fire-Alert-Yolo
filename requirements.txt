@@ -1,0 +1,11 @@
+# Core
+ultralytics>=8.0.0
+opencv-python>=4.8
+cvzone>=1.6.1
+pygame>=2.5
+PyYAML>=6.0
+
+# Common deps that Ultralytics / CV rely on
+numpy>=1.24
+pillow>=9.5
+tqdm>=4.66
